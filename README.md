@@ -4,7 +4,7 @@ Full-Stack Software Developer focused on building clean, scalable applications w
 
 <img width="1848" height="796" alt="image" src="https://github.com/user-attachments/assets/3a11b480-83a1-43ee-b7a3-381ca0867e98" />
 
-I have been working with software for over 2 yeard and enjoy working across the stack — from backend APIs to frontend interfaces — with an emphasis on maintainable code, modular design, and real-world development practices.
+I have been working with software for over 2 years and I enjoy working across the stack — from backend APIs to frontend interfaces — with an emphasis on maintainable code, modular design, and real-world development practices.
 
 ---
 
