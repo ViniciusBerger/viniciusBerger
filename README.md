@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi, I’m Vinicius 
 
-<!--
-**ViniciusBerger/viniciusBerger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Software Developer focused on building clean, scalable applications with strong architectural foundations.
 
-Here are some ideas to get you started:
+<img width="1848" height="796" alt="image" src="https://github.com/user-attachments/assets/3a11b480-83a1-43ee-b7a3-381ca0867e98" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have been working with software for over 2 yeard and enjoy working across the stack — from backend APIs to frontend interfaces — with an emphasis on maintainable code, modular design, and real-world development practices.
+
+---
+
+## Tech Stack
+
+### Languages
+- Java  
+- JavaScript / TypeScript  
+- Python
+
+### Backend
+- Node.js  
+- NestJS
+- React native  
+- Spring Boot  
+- REST APIs  
+- Relational Databases (PostgreSQL / Oracle)
+- NoSQL databases
+
+### Frontend
+- React  
+- Next.js  
+- HTML / CSS  
+
+### Architecture & Practices
+- Layered architecture (Controller / Service / Repository)
+- Feature-based modular design
+- Hexagonal architecture
+- DTO validation
+- Dependency injection
+- Clean code principles
+- Git & version control
+- Environment-based configuration
+
+---
+
+##  What I like most
+
+- Writing readable, maintainable code  
+- Designing scalable backend systems  
+- Building APIs that follow clean architectural patterns  
+- Learning how real production systems are structured  
+- Collaborating in team environments  
+
+I enjoy breaking down problems, thinking through system design, and improving projects iteratively.
+
+---
+
+##  About Me
+
+- Based in Calgary, Canada  
+- Bilingual: English & Portuguese  
+- Software Development at SAIT  
+- Always learning and improving  
+
+---
+
+##  Let’s connect
+
+Feel free to reach out if you’d like to collaborate or just talk tech.
+
+Thanks for stopping by.
