@@ -6,7 +6,7 @@ Full-Stack Software Developer focused on building clean, scalable applications w
 
 my site: https://viniciusbergerportifolio.vercel.app/
 
-I have been working with software for over 2 years and I enjoy working across the stack. from backend to frontend interfaces. with an emphasis on maintainable code, modular design, and real-world development practices.
+I have been working with software for over 3 years and I enjoy working across the stack. from backend to frontend interfaces. with an emphasis on maintainable code, modular design, and real-world development practices.
 
 ---
 
